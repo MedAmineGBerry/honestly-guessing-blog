@@ -9,6 +9,7 @@ When the site is switched on, it is at <https://medaminegberry.github.io/honestl
 | Op. | Post | Verdict | Code |
 |---|---|---|---|
 | 1 | Do we really have only one soulmate in the world? | No, more like 14 | [soulmates](https://github.com/MedAmineGBerry/soulmates) |
+| 2 | How bad is it to leave money in the bank? | Not so bad, but still bad | [money in the bank](https://github.com/MedAmineGBerry/money-in-the-bank) |
 
 ## Look at it on your machine
 
@@ -81,6 +82,7 @@ If the site does not react, look at Settings, then Pages, on GitHub. The branch 
 | `theme.scss` | The look: cream paper, warm ink, the six sleeve colours. |
 | `listing.ejs` | The home page, one row per post. |
 | `posts/title-block.html` | The header of a post, with the verdict sticker. |
+| `img/card.png` | The picture for shared links to the home page. A post sets its own with `image:`, 1200 by 630 pixels. |
 | `fonts/` | Fraunces and IBM Plex Sans, served from this site. |
 | `docs/` | The rendered site on your machine. It is not committed. |
 

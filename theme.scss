@@ -63,7 +63,7 @@ $sleeves: (
 .navbar-title, .navbar-nav .nav-link { @include label; color: $ink; }
 
 // Text.
-main p, main li { line-height: 1.7; }
+main p, main li { line-height: 1.7; overflow-wrap: anywhere; }
 h2 { margin-top: 2.6rem; border-bottom: 0; font-size: 1.6rem; }
 main a:not(.record) { text-decoration: underline; text-decoration-color: var(--s1); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 main a:not(.record):hover { text-decoration-thickness: 4px; }

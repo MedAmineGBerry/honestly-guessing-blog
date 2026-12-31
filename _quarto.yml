@@ -1,11 +1,14 @@
 project:
   type: website
   output-dir: docs   # rendered here, then pushed to the branch gh-pages by "quarto publish"
+  resources:
+    - "google*.html"   # proves to Google Search Console that the site is ours; it has to stay
 
 website:
   title: "Honestly Guessing"
   description: "We all grew up with sayings that either gave us hope or held us back. Now that I work with data, I hope to bring some clarity to folk wisdom, and to learn from it in return."
   site-url: https://medaminegberry.github.io/honestly-guessing-blog
+  image: img/card.png  # the picture for shared links to pages without their own, such as the home page
   open-graph: true     # the tags LinkedIn and other sites read to build a link preview
   twitter-card: true
   navbar:
@@ -24,5 +27,6 @@ format:
   html:
     theme: [default, theme.scss]   # the default theme loads no fonts from other servers
     toc: true
+    canonical-url: true   # tells search engines the one right address of each page
     link-external-newwindow: true
     html-math-method: plain   # no maths library from another server; a post that needs one can switch it on

@@ -1,5 +1,6 @@
 ---
 pagetitle: "Honestly Guessing"
+description-meta: "A blog that takes sayings and folk wisdom and checks what the data has to say about them."
 listing:
   contents: posts
   sort: "date desc"
