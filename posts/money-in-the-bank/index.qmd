@@ -1,0 +1,152 @@
+---
+title: "How bad is it to leave money in the bank?"
+description: "10,000 € left in the bank at the end of 2002 bought about 7,100 € worth of things by the end of 2025. That is a loss of about 1.5% a year, and about half of it came in three years."
+date: 2026-12-30   # set to the day the post goes out
+opus: 2
+verdict: "Not so bad, but still bad"
+minutes: 10   # about 2,120 words of text at 220 a minute
+sleeve: blue
+resources:
+  - cash.js
+  - chart_data.json
+categories: [bayes, pymc, money, folk wisdom]
+---
+
+## Your money is melting in the bank
+
+In *It's a Wonderful Life*, Uncle Billy manages to lose 8,000 dollars inside the bank, on Christmas Eve of all days, before he can even deposit them. Most of us have a different uncle at the table around this time of year, one who has never lost a single euro and is still worried, mostly for us. He hears that our savings are in the bank, puts his fork down and tells us that our money is melting there (he also says the stock market is a casino, so I am not sure where he wants us to put it).
+
+He means well, and he has a point. But he never says how fast it melts, and a worry without a number can grow as big as it likes, so I went looking for the number.
+
+I followed 10,000 € through 23 years of German interest rates and prices, from the end of 2002 to the end of 2025, and then used a small Bayesian model to look ten years ahead. The average account lost about 1.5% of its buying power a year, about half of that loss came in only three years, and the next ten years will probably look similar, give or take a lot. All the code is in the [repository for this post](https://github.com/MedAmineGBerry/money-in-the-bank).
+
+Before we start, I should say that I work with data and I am not an economist. Take this post as a rule of thumb that gives you a direction. It is not financial advice, and for the big decisions please talk to somebody who knows your situation (and no, the uncle does not count).
+
+## What 10,000 € bought since 2003
+
+The melting is hard to see, because nothing on your bank statement ever goes down. The number stays, a few euros of interest join it, and the loss waits for you at the supermarket, where the same money fills a smaller bag. Economists call it money illusion when we look at the number and forget what it buys.
+
+So I looked at what it buys, in three places. The first is a current account that pays nothing. The second I call the average account, because it uses the average rate on all the money that households can take out any day, so current accounts and Tagesgeld (savings you can reach at any time) mixed together. The third is a fixed deposit of up to one year, renewed again and again at the average rate for new contracts. Every month the interest goes in, and then I divide by how much prices have risen since the end of 2002.
+
+```{=html}
+
+{{< include _chart_accounts.html >}}
+
+```
+
+At the end of 2025, the money in the current account buys what about 6,200 € bought at the end of 2002. In the average account it is about 7,100 €, and in the fixed deposit about 8,500 €. That is a loss of 2.1%, 1.5% and 0.7% a year, and a good Tagesgeld account did better than the average, because the average carries all those current accounts that pay nothing.
+
+So yes, dear uncle, it melts in all three. It has also been melting for a very long time, because the Bundesbank looked back to 1967, found several phases in which the interest on savings was lower than inflation, and concluded that this is [nothing unusual](https://www.bundesbank.de/de/aufgaben/themen/negative-reale-verzinsung-von-einlagen-kein-neues-phaenomen-664008).
+
+## About half of it went in three years
+
+What counts is the real interest rate, the interest you get minus the inflation you live through. In 2022 the average account paid nothing while prices rose by 9.6% from one December to the next, so at the end of the year the same money bought 8.8% less (100 € divided by 1.096 leaves you with about 91 €).
+
+```{=html}
+
+{{< include _chart_years.html >}}
+
+```
+
+For 18 years the tap was only dripping, and until the end of 2020 the average account lost about 0.7% a year. Then a pipe burst (yes, first melting and now plumbing). In 2021, 2022 and 2023, energy prices, missing deliveries and the war in Ukraine pushed prices up while the interest stayed close to zero, and those three years alone took about half of the whole loss.
+
+A note for the careful reader: Germany lowered VAT for the second half of 2020 and raised it again in January 2021, so this chart is a little too kind to 2020 and a little too hard on 2021. The three years together barely change, and with yearly averages, the way inflation is usually reported, they still take about half.
+
+## Does everyone lose the same?
+
+No, because nobody buys the average basket. If we set prices at the end of 2002 to 100, all prices together stand at 162 at the end of 2025, but food stands at 191, energy at 226 and rent at only 137.
+
+```{=html}
+
+{{< include _chart_prices.html >}}
+
+```
+
+So if a big part of your money goes to heating and the supermarket, you lost more than the average says. The rent number covers old contracts as well as new ones, and anyone who had to find a flat in a big city lately is allowed to laugh at it. If you want your own number, Destatis has a [personal inflation calculator](https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/PersonalInflationCalculator.html) where you move a few sliders until the basket looks like yours.
+
+I used the harmonised index, the one Europe uses to compare countries, and it rose faster than the German index you hear about in the news. For 2022 it says 8.7%, and the German one says 6.9%. With the German index the loss gets a bit smaller: in March 2025, where my copy of it ends, the average account stands at about 7,500 € instead of 7,200 €.
+
+## Losing money or missing out?
+
+Now, about that casino. The same 10,000 € in a broad index of eurozone stocks, with every dividend reinvested, would buy what about 37,000 € bought at the end of 2002. That is 5.8% a year on top of inflation, before costs and taxes, and it looks like the end of the discussion.
+
+But the end of 2002 was a kind moment to walk in, right after a crash. Somebody who walked in at the end of May 2007 saw 57% of their buying power disappear by February 2009, and had to wait until March 2015 just to be back where they started. Economists call the extra return a risk premium, and I read it as the payment for sitting through years like those without selling.
+
+So missing out is real, and it hurts less than losing money you needed next month. Which of the two should worry you depends on when you need the money.
+
+## How much cash should sit in the bank?
+
+Cash has a job. It pays for the washing machine that dies in January and for the weeks between two jobs, and the usual rule of thumb is to keep three to six months of spending ready for days like that.
+
+On a buffer of 10,000 €, a loss of 1.5% is about 150 € a year, or 12 € a month. An economist would stop me here, because inflation eats at every safe place, so the real price of having the money ready any day is only what the fixed deposit would have paid on top. That was about 0.8% a year, so 80 €. Either way, we are talking about the price of a streaming subscription, and this one lets you sleep.
+
+It gets expensive when the money has no job at all. 100,000 € left in a current account at the end of 2002 now buys what 62,000 € bought back then, so 38,000 € of buying power is gone. (100,000 € is also what the legal deposit protection covers per person and bank, so above that, inflation is not the only question.)
+
+With large sums, the tax office takes a seat at the table too. It takes 26.375% of your interest, which is 25% plus the solidarity surcharge, and church tax if you pay it, even in a year when inflation has already eaten all of that interest. The first 1,000 € of investment income per person and year are free, so at the 0.47% that the average account paid in 2025, you would need more than 200,000 € before it starts.
+
+## What about the next ten years?
+
+Everything so far has already happened, so it only needed arithmetic. For the future I need a model, and I gave it one number per year, the real rate r, which says by how many percent the average account gained or lost buying power. The model believes three things about it:
+
+1. There is a long run average, μ (mu), that r keeps coming back to, because central banks push back when inflation runs away.
+2. Each year remembers the one before, because prices and interest rates need time to change. φ (phi) is the share of last year's distance from the average that is still there.
+3. Each year brings a surprise, and σ (sigma) is the usual size of it.
+
+Let us try it with made up numbers. Say the average is −1, half of the distance stays (φ = 0.5) and this year was −3. That is 2 below the average, 1 of those 2 stays, so for next year we expect −2, and then the surprise comes on top.
+
+Bayesian means that I first write down what I find plausible, the prior, and then let the 23 years of data correct me, which gives the posterior. I said that μ is somewhere around 0, give or take 2 points, that φ is anything between 0 and 1, and that σ is most likely below 4 points. The data answered with a μ of about −1.2% a year, a φ of about 0.55 and a σ of about 2 points. The 94% interval for μ goes from −3.0% to +1.2%, so not even the sign is certain, and 23 years cannot tell us more than that.
+
+Then I let the model play out the next ten years 4,000 times.
+
+```{=html}
+
+{{< include _chart_future.html >}}
+
+```
+
+In the middle case, 10,000 € in the average account buys what about 8,700 € buys today, a loss of about 1.4% a year. In 9 of 10 cases it lands between 6,600 € and 11,600 €, and in fewer than 1 in 5 the money beats prices.
+
+I also tried to break it. Two other priors, yearly averages in place of December to December, and a version that expects the odd extreme year like 2022 all put the middle between 8,600 € and 9,000 €. That last version narrows the range to between 7,400 € and 10,800 €, so I trust the middle more than the edges.
+
+The model also knows nothing except these 23 years. It has not read what the European Central Bank plans or what the markets expect, so take it as a picture of how things usually go, with the next crisis not announced yet.
+
+## What does your cash cost you?
+
+Type in what you keep in the bank and pick a number of years. If you add what you spend in a month, six months of it are set aside as your buffer, and you see what the rest costs you.
+
+```{=html}
+<figure class="cash" id="cash">
+<label>Money in the bank <input type="number" name="amount" value="10000" min="0" step="500"> €</label>
+<label>Years <input type="range" name="years" min="1" max="10" value="10"> <span data-years>10</span></label>
+<label>What you spend in a month, if you like <input type="number" name="spend" min="0" step="100"> €</label>
+<p data-out aria-live="polite"></p>
+<figcaption>An illustration from the model above, for the average account. It is not financial advice.</figcaption>
+</figure>
+<script src="cash.js"></script>
+```
+
+## What I would tell my uncle
+
+Uncle Billy gets saved in the end, because the whole town walks in and puts its money on the table. Ours deserves at least a thank you. He is right that money melts in the bank, and when a large sum sits at 0% for twenty years without a plan, he is right to put his fork down.
+
+But the money that keeps us safe melts by about 12 € a month for every 10,000 €, and for me personally, that is a fair price for not having to worry in January.
+
+So keep your buffer, give the rest a job, pass the potatoes, and happy new year, everyone!
+
+## What I left out
+
+- All numbers are before tax, and account fees are not included.
+- The average account hides big differences. The best offers paid more than the average, but I found no clean history of them.
+- For the fixed deposit I use each month's new rate for the whole amount. A real contract keeps its old rate until it ends, so it follows with a delay.
+- The price index does not include the cost of living in a home you own.
+- The model treats interest and inflation as one number, although they move separately.
+- I did not look at debt. Whoever pays interest on an overdraft loses far more there than inflation takes from a savings account.
+
+## Data and credits
+
+- Interest rates of German banks for households: Deutsche Bundesbank, through the [ECB Data Portal](https://data.ecb.europa.eu/), dataset MIR, series M.DE.B.L21.A.R.A.2250.EUR.N (money available any day) and M.DE.B.L22.F.R.A.2250.EUR.N (new contracts of up to one year).
+- Harmonised index of consumer prices for Germany, with food, energy and rents: [ECB Data Portal](https://data.ecb.europa.eu/), dataset ICP.
+- German consumer price index: OECD, through [FRED](https://fred.stlouisfed.org/series/DEUCPIALLMINMEI). The 6.9% for 2022 is from the [Destatis press release of 16 January 2025](https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/01/PD25_020_611.html).
+- Effect of the VAT change on inflation in 2021: [Destatis press release of 19 January 2022](https://www.destatis.de/EN/Press/2022/01/PE22_025_611.html).
+- Stocks: NASDAQ Eurozone Large Mid Cap Euro Total Return Index, through [FRED](https://fred.stlouisfed.org/series/NASDAQNQEUROLMEURT).
+- Deposit protection: [BaFin](https://www.bafin.de/DE/Verbraucher/Bank/Einlagensicherung/einlagensicherung_node.html).
