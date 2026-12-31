@@ -88,7 +88,7 @@
     "href": "posts/money-in-the-bank/index.html#data-and-credits",
     "title": "How bad is it to leave money in the bank?",
     "section": "Data and credits",
-    "text": "Data and credits\n\nInterest rates of German banks for households: Deutsche Bundesbank, through the ECB Data Portal, dataset MIR, series M.DE.B.L21.A.R.A.2250.EUR.N (money available any day) and M.DE.B.L22.F.R.A.2250.EUR.N (new contracts of up to one year).\nHarmonised index of consumer prices for Germany, with food, energy and rents: ECB Data Portal, dataset ICP.\nGerman consumer price index: OECD, through FRED. The 6.9% for 2022 is from the Destatis press release of 16 January 2025.\nEffect of the VAT change on inflation in 2021: Destatis press release of 19 January 2022.\nStocks: NASDAQ Eurozone Large Mid Cap Euro Total Return Index, through FRED.\nDeposit protection: BaFin."
+    "text": "Data and credits\n\nInterest rates of German banks for households: Deutsche Bundesbank, through the ECB Data Portal, dataset MIR, series M.DE.B.L21.A.R.A.2250.EUR.N (money available any day) and M.DE.B.L22.F.R.A.2250.EUR.N (new contracts of up to one year).\nHarmonised index of consumer prices for Germany, with food, energy and rents: ECB Data Portal, dataset ICP.\nGerman consumer price index: OECD, through FRED. The 6.9% for 2022 is from the Destatis press release of 16 January 2025.\nEffect of the VAT change on inflation in 2021: Destatis press release of 19 January 2022.\nStocks: NASDAQ Eurozone Large Mid Cap Euro Total Return Index, through FRED.\nDeposit protection: BaFin.\n\n\n\nShare: LinkedIn / WhatsApp / Email"
   },
   {
     "objectID": "posts/soulmates/index.html",
@@ -158,7 +158,7 @@
     "href": "posts/soulmates/index.html#data-and-credits",
     "title": "Do we really have only one soulmate in the world?",
     "section": "Data and credits",
-    "text": "Data and credits\n\nPOLYMOD social contact data: Mossong et al. 2008, Zenodo record 3874557, licence CC BY-NC 4.0.\nSocial contact data for France: Béraud et al. 2015, Zenodo record 3886590, licence CC BY-NC-ND 4.0.\nUnited Nations, World Population Prospects 2024, licence CC BY 3.0 IGO.\nRosenfeld, Michael J., Reuben J. Thomas, and Sonia Hausen. 2023. How Couples Meet and Stay Together 2017-2020-2022 combined dataset. [Computer files]. Stanford, CA: Stanford University Libraries. https://data.stanford.edu/hcmst2017\nSpeed dating: Fisman, Iyengar, Kamenica and Simonson, 2006, Quarterly Journal of Economics.\nThe question: Randall Munroe, What If?, the chapter on soulmates.\nTools: PyMC, ArviZ, PreliZ, marimo and Quarto."
+    "text": "Data and credits\n\nPOLYMOD social contact data: Mossong et al. 2008, Zenodo record 3874557, licence CC BY-NC 4.0.\nSocial contact data for France: Béraud et al. 2015, Zenodo record 3886590, licence CC BY-NC-ND 4.0.\nUnited Nations, World Population Prospects 2024, licence CC BY 3.0 IGO.\nRosenfeld, Michael J., Reuben J. Thomas, and Sonia Hausen. 2023. How Couples Meet and Stay Together 2017-2020-2022 combined dataset. [Computer files]. Stanford, CA: Stanford University Libraries. https://data.stanford.edu/hcmst2017\nSpeed dating: Fisman, Iyengar, Kamenica and Simonson, 2006, Quarterly Journal of Economics.\nThe question: Randall Munroe, What If?, the chapter on soulmates.\nTools: PyMC, ArviZ, PreliZ, marimo and Quarto.\n\n\n\nShare: LinkedIn / WhatsApp / Email"
   },
   {
     "objectID": "index.html",
