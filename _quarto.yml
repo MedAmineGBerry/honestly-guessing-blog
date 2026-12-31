@@ -27,6 +27,9 @@ format:
   html:
     theme: [default, theme.scss]   # the default theme loads no fonts from other servers
     toc: true
+    include-in-header:   # the font of the top bar loads first, so the words do not change width
+      text: |
+        <link rel="preload" as="font" type="font/woff2" crossorigin href="/site_libs/bootstrap/fonts/IBMPlexSans-400-normal.woff2">
     canonical-url: true   # tells search engines the one right address of each page
     link-external-newwindow: true
     html-math-method: plain   # no maths library from another server; a post that needs one can switch it on

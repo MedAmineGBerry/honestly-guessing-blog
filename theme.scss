@@ -63,6 +63,13 @@ $sleeves: (
 .navbar { box-shadow: none; border: 0; }
 .navbar-title, .navbar-nav .nav-link { @include label; color: $ink; }
 .navbar-brand { display: flex; align-items: center; }
+// Quarto adds the search icon and the space under the top bar with a script, after the page is drawn.
+// Both get their final size here, so nothing jumps while a page loads. The heights are those of the top bar.
+#quarto-search { min-width: 40px; min-height: 31px; }
+.navbar-nav .bi { display: inline-block; width: 1.25em; letter-spacing: 0; position: relative; top: 1.5px; }
+body.nav-fixed { padding-top: 77px; }
+@media (min-width: 992px) { body.nav-fixed { padding-top: 89px; } }
+html { scrollbar-gutter: stable; }  // the same width with and without a scrollbar
 @media (min-width: 992px) { .navbar-nav { align-items: center; } }  // the name, the word About and the icons on one line
 
 // Text.
