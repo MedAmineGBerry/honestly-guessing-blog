@@ -6,6 +6,8 @@ listing:
   template: listing.ejs
   date-format: "MMMM YYYY"
   fields: [title, date, reading-time]
+  feed:
+    type: metadata   # title, description and link; the charts and calculators only work on the page itself
 toc: false
 ---
 

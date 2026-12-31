@@ -16,6 +16,9 @@ website:
       - icon: github
         href: https://github.com/MedAmineGBerry
         aria-label: GitHub
+      - icon: rss
+        href: index.xml
+        aria-label: RSS feed
 
 format:
   html:
