@@ -38,12 +38,13 @@ $sleeves: (
 @font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-400-normal.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font-display: swap; }
 
 @mixin sleeve($c) { --s1: #{nth($c, 1)}; --s2: #{nth($c, 2)}; --s3: #{nth($c, 3)}; --on-s1: #{nth($c, 4)}; }
-// Mustard is the house colour, for pages without posts, such as About.
+// Mustard is the colour of a page that names no other.
 :root { @include sleeve(map-get($sleeves, mustard)); }
 // A post header carries the class "sleeve-name". The whole page then takes that colour.
 @each $name, $c in $sleeves {
   .sleeve-#{$name}, body:has(#title-block-header.sleeve-#{$name}),
-  body:has(.record:first-child.sleeve-#{$name}) { @include sleeve($c); }  // the home page takes the colour of the newest post
+  body:has(.record:first-child.sleeve-#{$name}),
+  body:has(.record-colour.sleeve-#{$name}) { @include sleeve($c); }  // the home page and About take the colour of the newest post
 }
 
 // Small spaced capitals, for labels and navigation.
@@ -61,6 +62,8 @@ $sleeves: (
 }
 .navbar { box-shadow: none; border: 0; }
 .navbar-title, .navbar-nav .nav-link { @include label; color: $ink; }
+.navbar-brand { display: flex; align-items: center; }
+@media (min-width: 992px) { .navbar-nav { align-items: center; } }  // the name, the word About and the icons on one line
 
 // Text.
 main p, main li { line-height: 1.7; overflow-wrap: anywhere; }
@@ -90,6 +93,9 @@ figcaption { font-style: italic; font-size: .9rem; color: $muted; }
 h1.title { font-size: 3.1rem; line-height: 1; letter-spacing: -.01em; margin: 0; }
 p.subtitle { font-style: italic; font-size: 1.15rem; line-height: 1.4; margin: .9rem 0 0; }
 .title-text .label { margin: 1rem 0 0; }
+
+// The name under the title of the About page.
+.byline { display: block; margin: -1.6rem 0 2.2rem; }
 
 // The home page: a shelf of records, the newest one large.
 .tagline { font-style: italic; font-size: 1.3rem; line-height: 1.35; max-width: 30rem; margin: 2.2rem 0; }

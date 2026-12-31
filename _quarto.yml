@@ -20,7 +20,7 @@ website:
         href: https://github.com/MedAmineGBerry
         aria-label: GitHub
       - icon: rss
-        href: index.xml
+        href: about.qmd#rss   # the feed itself is raw code in a browser, so the icon opens the explanation
         aria-label: RSS feed
 
 format:

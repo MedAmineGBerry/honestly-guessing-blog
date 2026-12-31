@@ -1,9 +1,17 @@
 ---
 title: "About"
-author: "Mohamed Amine Jebari"
 toc: false
+listing:   # draws nothing: it hands the colour of the newest post to this page
+  contents: posts
+  sort: "date desc"
+  max-items: 1
+  template: sleeve.ejs
 ---
+
+[Mohamed Amine Jebari]{.label .byline}
 
 Honestly Guessing is my blog. I try to investigate sayings, common ideas and other things people repeat, and check what the data says about them. You will also find my talks here.
 
 The code is on [GitHub](https://github.com/MedAmineGBerry), so you can run it and check me.
+
+[To read the blog in a feed reader, use this address:]{#rss} `https://medaminegberry.github.io/honestly-guessing-blog/index.xml`

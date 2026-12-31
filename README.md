@@ -81,6 +81,7 @@ If the site does not react, look at Settings, then Pages, on GitHub. The branch 
 | `_quarto.yml` | Site settings. The output goes to `docs/`. |
 | `theme.scss` | The look: cream paper, warm ink, the six sleeve colours. |
 | `listing.ejs` | The home page, one row per post. |
+| `sleeve.ejs` | Gives the About page the colour of the newest post. |
 | `posts/title-block.html` | The header of a post, with the verdict sticker. |
 | `img/card.png` | The picture for shared links to the home page. A post sets its own with `image:`, 1200 by 630 pixels. |
 | `fonts/` | Fraunces and IBM Plex Sans, served from this site. |
