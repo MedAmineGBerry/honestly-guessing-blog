@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Honestly Guessing</title>
+<link>https://medaminegberry.github.io/honestly-guessing-blog/</link>
+<atom:link href="https://medaminegberry.github.io/honestly-guessing-blog/index.xml" rel="self" type="application/rss+xml"/>
+<description>We all grew up with sayings that either gave us hope or held us back. Now that I work with data, I hope to bring some clarity to folk wisdom, and to learn from it in return.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 29 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>How bad is it to leave money in the bank?</title>
+  <dc:creator>Mohamed Amine Jebari</dc:creator>
+  <link>https://medaminegberry.github.io/honestly-guessing-blog/posts/money-in-the-bank/</link>
+  <description><![CDATA[ 10,000 € left in the bank at the end of 2002 bought about 7,100 € worth of things by the end of 2025. That is a loss of about 1.5% a year, and about half of it came in three years. ]]></description>
+  <category>bayes</category>
+  <category>pymc</category>
+  <category>money</category>
+  <category>folk wisdom</category>
+  <guid>https://medaminegberry.github.io/honestly-guessing-blog/posts/money-in-the-bank/</guid>
+  <pubDate>Tue, 29 Dec 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://medaminegberry.github.io/honestly-guessing-blog/posts/money-in-the-bank/img/card.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Do we really have only one soulmate in the world?</title>
+  <dc:creator>Mohamed Amine Jebari</dc:creator>
+  <link>https://medaminegberry.github.io/honestly-guessing-blog/posts/soulmates/</link>
+  <description><![CDATA[ If everyone had exactly one soulmate, your chance of finding them would be about 1 in 261,000. Real couples point to about 14 possible partners. ]]></description>
+  <category>bayes</category>
+  <category>pymc</category>
+  <category>folk wisdom</category>
+  <guid>https://medaminegberry.github.io/honestly-guessing-blog/posts/soulmates/</guid>
+  <pubDate>Wed, 11 Nov 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://medaminegberry.github.io/honestly-guessing-blog/posts/soulmates/img/card.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+</channel>
+</rss>
