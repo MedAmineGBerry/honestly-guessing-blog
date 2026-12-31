@@ -6,6 +6,8 @@ opus: 2
 verdict: "Not so bad, but still bad"
 minutes: 10   # about 2,120 words of text at 220 a minute
 sleeve: blue
+image: img/card.png   # the picture a shared link shows
+image-alt: "The title of the post on cream paper, with a round blue sticker that says: Not so bad, but still bad"
 resources:
   - cash.js
   - chart_data.json
